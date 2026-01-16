@@ -1,0 +1,33 @@
+{
+  "title": "Relay Token Price Comparison",
+  "filters": {
+    "model_general": "General",
+    "model_claude": "Claude Code",
+    "model_codex": "Codex / GPT",
+    "model_gemini": "Gemini",
+    "price_all": "All",
+    "price_volume": "Pay-as-you-go",
+    "price_monthly": "Monthly",
+    "price_deposit": "Min Deposit",
+    "filter_unstable": "Hide Unstable",
+    "select_model_placeholder": "Select model..."
+  },
+  "chart": {
+    "title": "Price Comparison ({{model}})",
+    "legend_input": "Input Price (1M tokens)",
+    "legend_output": "Output Price (1M tokens)",
+    "legend_monthly": "Monthly Price (CNY/Month)",
+    "legend_deposit": "Min Deposit (CNY)",
+    "tooltip_input": "Input Price",
+    "tooltip_output": "Output Price",
+    "tooltip_monthly": "Monthly Price",
+    "tooltip_deposit": "Min Deposit"
+  },
+  "footer": {
+    "disclaimer": "Data for reference only. Please check official websites for actual pricing.",
+    "last_updated": "Last updated:"
+  },
+  "providers": {
+    "official": "Official"
+  }
+}
