@@ -1,0 +1,38 @@
+{
+  "title": "中转网 Token 价格对比",
+  "filters": {
+    "price_all": "全部",
+    "price_volume": "按量",
+    "price_monthly": "包月",
+    "price_deposit": "起充金额",
+    "filter_unstable": "过滤不稳定",
+    "select_model_placeholder": "选择模型...",
+    "grouped": "分开",
+    "stacked": "叠加"
+  },
+  "chart": {
+    "title": "价格对比 ({{model}})",
+    "legend_input": "输入价格 (百万 tokens)",
+    "legend_output": "输出价格 (百万 tokens)",
+    "legend_monthly": "包月价格 (元/月)",
+    "legend_deposit": "起充金额 (元)",
+    "tooltip_input": "输入价格",
+    "tooltip_output": "输出价格",
+    "tooltip_monthly": "包月价格",
+    "tooltip_deposit": "起充金额"
+  },
+  "footer": {
+    "disclaimer": "数据仅供参考，实际价格请以各服务商官网为准",
+    "last_updated": "最后更新："
+  },
+  "table": {
+    "provider": "服务商",
+    "inputPrice": "输入价格 (¥/百万tokens)",
+    "outputPrice": "输出价格 (¥/百万tokens)",
+    "monthlyPrice": "包月价格 (¥/月)",
+    "minDeposit": "最低充值 (¥)"
+  },
+  "providers": {
+    "official": "官方"
+  }
+}

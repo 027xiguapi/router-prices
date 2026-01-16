@@ -1,23 +1,23 @@
 # Relay Token Price Comparison
 
-An open-source token price comparison tool for AI API relay services. Compare pricing across multiple providers with interactive charts and filtering options.
+An open-source token price comparison tool for AI API relay services built with Next.js 16.
 
 ## Features
 
 - Multi-model price comparison (Claude, GPT, Gemini, etc.)
 - Multiple pricing dimensions (pay-as-you-go, monthly, minimum deposit)
-- Interactive bar charts with tooltips
+- Interactive bar charts
 - Filter unstable providers
 - Bilingual support (English/Chinese)
-- Responsive design
+- Static export support
 
 ## Tech Stack
 
-- React 18 + TypeScript
-- Vite
-- Tailwind CSS
+- Next.js 16.1.2
+- React 19
+- TypeScript
+- Tailwind CSS 4
 - Recharts
-- i18next
 
 ## Getting Started
 
@@ -30,6 +30,27 @@ pnpm dev
 
 # Build for production
 pnpm build
+
+# Start production server
+pnpm start
+```
+
+## Project Structure
+
+```
+├── app/
+│   ├── globals.css      # Global styles
+│   ├── layout.tsx       # Root layout
+│   └── page.tsx         # Home page
+├── components/
+│   ├── ui/              # UI components
+│   ├── TokenPriceChart.tsx
+│   └── LanguageSwitcher.tsx
+└── lib/
+    ├── data.ts          # Provider data
+    ├── i18n.ts          # Translations
+    ├── utils.ts         # Utilities
+    └── locales/         # Language files
 ```
 
 ## License
